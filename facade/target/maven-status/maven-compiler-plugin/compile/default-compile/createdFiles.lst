@@ -1,0 +1,4 @@
+edu\escuelaing\arep\facade\FacadeServer.class
+edu\escuelaing\arep\facade\FacadeService.class
+edu\escuelaing\arep\facade\WebClientGenerator.class
+edu\escuelaing\arep\facade\BackendClient.class
